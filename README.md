@@ -43,7 +43,7 @@
 
 1.  Клонирование репозитория:
     ```bash
-    git clone https://github.com/ВАШ_НИКНЕЙМ/rick_and_morty_app.git
+    git clone https://github.com/ultraswaglol/rick_and_morty_app.git
     cd rick_and_morty_app
     ```
 
